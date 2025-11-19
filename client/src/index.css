@@ -15,36 +15,36 @@
   --card: 45 30% 95%;
   --card-foreground: 230 25% 15%;
   --card-border: 45 20% 90%;
-  --sidebar: 45 25% 93%;
-  --sidebar-foreground: 230 25% 18%;
-  --sidebar-border: 45 20% 86%;
-  --sidebar-primary: 38 75% 52%;
-  --sidebar-primary-foreground: 45 35% 98%;
-  --sidebar-accent: 43 45% 88%;
-  --sidebar-accent-foreground: 230 25% 20%;
-  --sidebar-ring: 38 75% 52%;
+  --sidebar: 215 70% 15%;
+  --sidebar-foreground: 45 35% 97%;
+  --sidebar-border: 215 60% 20%;
+  --sidebar-primary: 28 100% 64%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 43 65% 52%;
+  --sidebar-accent-foreground: 230 25% 15%;
+  --sidebar-ring: 28 100% 64%;
   --popover: 45 25% 91%;
   --popover-foreground: 230 25% 18%;
   --popover-border: 45 20% 84%;
-  --primary: 38 75% 52%;
-  --primary-foreground: 45 35% 98%;
+  --primary: 28 100% 64%;
+  --primary-foreground: 0 0% 100%;
   --secondary: 45 18% 85%;
   --secondary-foreground: 230 25% 20%;
   --muted: 43 15% 88%;
   --muted-foreground: 230 18% 35%;
-  --accent: 43 18% 90%;
-  --accent-foreground: 230 25% 20%;
+  --accent: 43 65% 52%;
+  --accent-foreground: 0 0% 100%;
   --destructive: 0 72% 42%;
   --destructive-foreground: 0 15% 98%;
   --input: 230 20% 65%;
-  --ring: 38 75% 52%;
+  --ring: 28 100% 64%;
   --chart-1: 230 60% 35%;
-  --chart-2: 38 75% 45%;
-  --chart-3: 200 55% 38%;
+  --chart-2: 28 100% 64%;
+  --chart-3: 43 65% 52%;
   --chart-4: 280 50% 40%;
   --chart-5: 20 65% 42%;
-  --font-sans: Open Sans, sans-serif;
-  --font-serif: Georgia, serif;
+  --font-sans: Inter, sans-serif;
+  --font-serif: Playfair Display, serif;
   --font-mono: Menlo, monospace;
   --radius: .5rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(230 15% 25% / 0.02);
@@ -99,32 +99,32 @@
   --card: 230 22% 10%;
   --card-foreground: 45 20% 92%;
   --card-border: 230 18% 13%;
-  --sidebar: 230 20% 12%;
-  --sidebar-foreground: 45 18% 88%;
-  --sidebar-border: 230 18% 16%;
-  --sidebar-primary: 38 75% 48%;
-  --sidebar-primary-foreground: 45 35% 98%;
-  --sidebar-accent: 43 25% 16%;
-  --sidebar-accent-foreground: 45 25% 90%;
-  --sidebar-ring: 38 75% 52%;
+  --sidebar: 215 70% 12%;
+  --sidebar-foreground: 45 35% 95%;
+  --sidebar-border: 215 60% 16%;
+  --sidebar-primary: 28 100% 60%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 43 65% 48%;
+  --sidebar-accent-foreground: 230 25% 10%;
+  --sidebar-ring: 28 100% 64%;
   --popover: 230 20% 14%;
   --popover-foreground: 45 18% 88%;
   --popover-border: 230 18% 18%;
-  --primary: 38 75% 48%;
-  --primary-foreground: 45 35% 98%;
+  --primary: 28 100% 60%;
+  --primary-foreground: 0 0% 100%;
   --secondary: 230 15% 18%;
   --secondary-foreground: 45 20% 90%;
   --muted: 230 12% 16%;
   --muted-foreground: 45 15% 65%;
-  --accent: 43 12% 15%;
-  --accent-foreground: 45 20% 88%;
+  --accent: 43 65% 48%;
+  --accent-foreground: 0 0% 100%;
   --destructive: 0 72% 42%;
   --destructive-foreground: 0 15% 98%;
   --input: 230 20% 35%;
-  --ring: 38 75% 52%;
+  --ring: 28 100% 64%;
   --chart-1: 200 70% 65%;
-  --chart-2: 38 80% 60%;
-  --chart-3: 180 60% 62%;
+  --chart-2: 28 100% 64%;
+  --chart-3: 43 65% 52%;
   --chart-4: 280 55% 68%;
   --chart-5: 20 70% 65%;
   --shadow-2xs: 0px 2px 0px 0px hsl(230 25% 5% / 0.20);
@@ -168,6 +168,10 @@
 @layer base {
   * {
     @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
   }
 
   body {
