@@ -1,0 +1,42 @@
+Crée un site web complet pour un médium européen, le grand maître Amayon, optimisé pour convertir les visiteurs en consultations WhatsApp.
+
+	Objectif principal : Faire en sorte que le visiteur clique sur WhatsApp (+33 7 80 78 26 81) pour lancer une consultation immédiate.
+
+	Public cible : Femmes et hommes européens (France, Belgique, Suisse) ayant des problèmes d’amour, d’argent ou des blocages personnels, recherchant un médium fiable et sérieux.
+
+	Ton : Bienveillant, rassurant, crédible, légèrement mystique, sérieux.
+
+	Palette de couleurs et visuels :
+		•	Fond général : Blanc / crème (#FDFCF6) avec dégradés doux derrière les sections importantes.
+	•	Titres / accents : Doré subtil (#D4AF37).
+	•	Textes principaux : Bleu foncé (#1A1A2E).
+	•	CTA boutons : Ambre chaud (#FFB347) avec texte blanc, légèrement animé au survol.
+	•	Footer / barres : Bleu nuit profond (#0B1D3F).
+	•	Images : photoréalistes, ultra-détaillées 4K, style européen et crédible, pas caricatural.
+
+	Structure et contenu à générer :
+		1.	Hero section avec image de fond photoréaliste et immersive :
+	•	Image : Maître Amayon méditant dans une lumière douce et mystique, ambiance européenne chaleureuse.
+	•	Texte accroche émotionnelle au centre : ciblant les problèmes précis du visiteur (amour perdu, finances bloquées, blocages personnels).
+	•	Sous-texte rassurant : « Consultation rapide, confidentielle et sécurisée ».
+	•	Bouton CTA principal : Ambre chaud avec texte blanc, légèrement animé, texte motivant : « Envoyez un message à Amayon maintenant ».
+	•	L’image doit être optimisée pour mobile et desktop, immersive et crédible.
+	2.	À propos du maître Amayon : histoire crédible, parcours, anecdotes concrètes de clients européens, sérieux, bienveillance et efficacité.
+	3.	Pourquoi choisir Amayon : preuves concrètes (années d’expérience, consultations gratuites, sécurité/confidentialité, témoignages réels).
+	4.	Services / spécialités : Amour, Argent, Protection, Tarot, Astrologie, Numérologie – avec illustrations photoréalistes, bénéfices concrets et texte émotionnel.
+	5.	Comment ça marche : guide clair étape par étape pour envoyer un message WhatsApp et recevoir une consultation.
+	6.	Témoignages détaillés : 5 à 10 témoignages crédibles, avec prénom, pays et problème résolu, accompagnés d’avatars photoréalistes stylisés.
+	7.	FAQ rassurante : confidentialité, paiement sécurisé, durée, langues disponibles.
+	8.	CTA répétitif et irrésistible : au moins 2 endroits sur le site, phrases créant un sentiment d’urgence doux et incitant à agir.
+	9.	Messages WhatsApp préremplis : pour différents besoins (amour, argent, urgence, découverte), formulation rassurante et motivante.
+	10.	Images à générer :
+
+		•	Maître Amayon méditant dans un décor européen chaleureux et mystique, lumière douce, 4K.
+	•	Clients soulagés après consultation, expressions réalistes, 4K.
+	•	Symboles subtils pour chaque spécialité (tarot, astrologie, numérologie, protection), photoréalistes et élégants.
+
+	Consignes supplémentaires :
+		•	Tout le site doit guider naturellement le visiteur vers le bouton WhatsApp.
+	•	Créer un sentiment de confiance, crédibilité et urgence douce.
+	•	Design épuré, professionnel, mobile-first, ambiance européenne sérieuse avec touches mystiques.
+	•	Fournir le résultat sous forme de site complet prêt à utiliser, avec tous les textes, CTA, sections et prompts images intégrés
